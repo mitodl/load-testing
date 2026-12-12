@@ -30,7 +30,7 @@ jobs:
         with:
           persist-credentials: false # ADAPT: private repositories delete this block (contract §3.1)
           fetch-depth: 0 # gitleaks-pr scans origin/main..HEAD, which needs history
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "26.13.0" # ADAPT: use node-version-file if the repository pins Node
       # Cache the package manager's download cache, not node_modules. Yarn checks each
